@@ -6,7 +6,7 @@ export const authors = "Kaustubh Kislay";
 export default function OneOnOnes() {
   return (
     <>
-      <p>I seem to be somewhat successful in getting opportunities (e.g., work trials, contract positions, interviews from Redwood, Bluedot, FarAI, etc.) at first contact with someone, especially from large conferences. Here is how I approach my meetings so that I can get what I want.</p>
+      <p>I seem to be somewhat successful in getting opportunities at first contact with someone, especially from large conferences. Here is how I approach my meetings so that I can get what I want.</p>
 
       <p>Much of getting opportunities in AI Safety comes down to, fortunately or unfortunately, socializing with the right people. Fellowship acceptance rates drop continuously, but getting face time with potential mentors increases your likelihood of acceptance drastically.</p>
 
