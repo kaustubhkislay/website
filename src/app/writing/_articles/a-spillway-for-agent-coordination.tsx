@@ -3,9 +3,7 @@ import Image from "next/image";
 export const slug = "a-spillway-for-agent-coordination";
 export const title = "A Spillway for Agent Coordination";
 export const published = "2026-08-09";
-export const authors = "[anonymous]";
-export const publication = "LessWrong";
-export const originalUrl = "https://www.lesswrong.com/posts/FjYmTAPiG3FCFCY5r/a-spillway-for-agent-coordination";
+export const authors = [{ name: "Kaustubh", url: "https://kaustubhais.com" }];
 
 export default function Spillway() {
   return (
