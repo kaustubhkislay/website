@@ -25,7 +25,7 @@ export default function Home() {
         My name is{" "}
         <a href={linkedInUrl} className={bioLinkClass}>Kaustubh</a> (cause-tu̇b){" "}
         <a href={linkedInUrl} className={bioLinkClass}>Kislay</a>.
-        I think de-risking transformative AI is of utmost importance.
+        I think de-risking transformative AI is of the utmost importance.
         Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
         I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
         <a href="http://aisaidsimply.com" className={bioLinkClass}>aisaidsimply.com</a> and{" "}
