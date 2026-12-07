@@ -5,7 +5,7 @@ import { ContactBar } from "./contact-bar";
 
 // Temporarily hide affiliations; set to true to restore the section.
 const SHOW_AFFILIATIONS = false;
-const bioLinkClass = "text-accent transition-colors hover:text-accent-hover";
+const bioLinkClass = "text-accent underline decoration-1 underline-offset-2 transition-colors hover:text-accent-hover";
 
 export default function Home() {
   return (
