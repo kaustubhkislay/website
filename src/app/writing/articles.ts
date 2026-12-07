@@ -1,3 +1,4 @@
+import * as Spillway from "./_articles/a-spillway-for-agent-coordination";
 import * as RewardHacking from "./_articles/your-ais-dont-do-what-you-want";
 import * as HighBandwidthMemory from "./_articles/south-korea-and-the-hbm-bottleneck";
 import * as SecretLoyalties from "./_articles/secret-loyalties-and-remote-influenceability";
@@ -10,6 +11,7 @@ export const articles = [
   NonNegotiables,
   Gametime,
   OneOnOnes,
+  Spillway,
   RewardHacking,
   SecretLoyalties,
   MoralReasoning,
