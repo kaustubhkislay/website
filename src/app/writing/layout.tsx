@@ -13,7 +13,7 @@ export default function WritingLayout({ children }: { children: ReactNode }) {
         <Link
           href={onIndex ? "/" : "/writing"}
           aria-label={onIndex ? "Back to home" : "Back to Writing"}
-          className="flex min-h-8 w-fit items-center text-sm text-accent underline underline-offset-2 hover:text-accent-hover"
+          className="flex min-h-8 w-fit items-center text-sm text-accent no-underline hover:text-accent-hover"
         >
           &lt;back
         </Link>
