@@ -9,75 +9,68 @@ const bioLinkClass = "text-accent underline decoration-1 underline-offset-2 tran
 
 export default function Home() {
   return (
-    <main className="home-page mx-auto w-full max-w-[640px] px-6">
-      <div className="grid grid-cols-[minmax(0,max-content)_96px] items-center justify-center gap-x-5 gap-y-6 sm:grid-cols-[minmax(0,max-content)_160px] sm:gap-x-8">
-        <div className="min-w-0">
-          <h1 className="text-[26px] sm:text-4xl font-bold tracking-tight leading-[1.1] text-text [overflow-wrap:anywhere]">
-            Kaustubh Kislay
-          </h1>
-          <ContactBar />
+    <main aria-label="Home" className="mx-auto w-full max-w-[768px] px-5 pt-8 pb-12 text-center sm:px-8 sm:pt-16">
+      <Image
+        src="/sunset-banner.jpeg"
+        alt="The sun sets behind a wooded ridge."
+        width={1500}
+        height={500}
+        sizes="(min-width: 768px) 704px, 100vw"
+        preload
+        className="mx-auto h-auto w-full"
+      />
+      <blockquote className="mt-5 text-xl leading-snug italic">
+        the true nature of man is fire
+      </blockquote>
 
-          <p className="mt-4 text-[15px] text-text-muted leading-relaxed">
-            My name is Kaustubh (cause-tu̇b) Kislay, I think de-risking transformative AI is of utmost importance.
-            Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
-            I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
-            <a href="http://aisaidsimply.com" className={bioLinkClass}>aisaidsimply.com</a> and{" "}
-            <a href="http://dconai.org" className={bioLinkClass}>dconai.org</a>.
-            Reach out if you are interested in learning more about my background or what I’m working on.
-          </p>
+      <p className="mx-auto mt-7 max-w-[58ch] text-base leading-7">
+        My name is Kaustubh (cause-tu̇b) Kislay, I think de-risking transformative AI is of utmost importance.
+        Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
+        I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
+        <a href="http://aisaidsimply.com" className={bioLinkClass}>aisaidsimply.com</a> and{" "}
+        <a href="http://dconai.org" className={bioLinkClass}>dconai.org</a>.
+        Reach out if you are interested in learning more about my background or what I’m working on.
+      </p>
+      <ContactBar />
+
+      {SHOW_AFFILIATIONS && (
+        <div className="mt-8">
+          <Section label="Affiliations, past and present">
+            <ul className="space-y-2">
+              <Affiliation
+                org="AI Said Simply"
+                role="Co-Founder"
+                href="https://aisaidsimply.com/"
+              />
+              <Affiliation
+                org="SPAR"
+                role="Mentor, Researcher"
+                href="https://sparai.org/"
+              />
+              <Affiliation
+                org="Bluedot"
+                role="Contractor"
+                href="https://bluedot.org/"
+              />
+              <Affiliation
+                org="Kairos"
+                role="SWE Contractor"
+                href="https://kairos-project.org/"
+              />
+              <Affiliation
+                org="Pathfinder"
+                role="Mentor"
+                href="https://pathfinder.kairos-project.org/"
+              />
+              <Affiliation
+                org="UChicago XLab"
+                role="Writer, Researcher"
+                href="https://xrisk.uchicago.edu/"
+              />
+            </ul>
+          </Section>
         </div>
-
-        <div className="aspect-[4/5] overflow-hidden">
-          <Image
-            src="/pfp_2.png"
-            alt="Kaustubh Kislay"
-            width={624}
-            height={520}
-            sizes="(min-width: 640px) 160px, 96px"
-            preload
-            className="h-full w-full object-cover"
-          />
-        </div>
-
-        {SHOW_AFFILIATIONS && (
-          <div className="col-span-2">
-            <Section label="Affiliations, past and present">
-              <ul className="space-y-2">
-                <Affiliation
-                  org="AI Said Simply"
-                  role="Co-Founder"
-                  href="https://aisaidsimply.com/"
-                />
-                <Affiliation
-                  org="SPAR"
-                  role="Mentor, Researcher"
-                  href="https://sparai.org/"
-                />
-                <Affiliation
-                  org="Bluedot"
-                  role="Contractor"
-                  href="https://bluedot.org/"
-                />
-                <Affiliation
-                  org="Kairos"
-                  role="SWE Contractor"
-                  href="https://kairos-project.org/"
-                />
-                <Affiliation
-                  org="Pathfinder"
-                  role="Mentor"
-                  href="https://pathfinder.kairos-project.org/"
-                />
-                <Affiliation
-                  org="UChicago XLab"
-                  role="Writer, Researcher"
-                  href="https://xrisk.uchicago.edu/"
-                />
-              </ul>
-            </Section>
-          </div>
-        )}
-      </div>
+      )}
     </main>
   );
 }
