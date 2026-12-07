@@ -29,7 +29,7 @@ export function ContactBar() {
   }
 
   return (
-    <nav aria-label="Contact" className="mt-6 text-[15px] leading-7">
+    <nav aria-label="Contact" className="relative mt-6 text-[15px] leading-7">
       {profiles.map(({ label, href }) => (
         <span key={label}>
           <a href={href} target="_blank" rel="noopener noreferrer" className={linkClass}>{label}</a>
@@ -39,7 +39,7 @@ export function ContactBar() {
       <button type="button" onClick={copyEmail} title="Copy email address" className={`cursor-pointer ${linkClass}`}>
         email
       </button>
-      <div role="status" className="text-sm">
+      <div role="status" className="absolute inset-x-0 top-full mt-1 text-sm">
         {copyStatus === "copied" && "Email address copied."}
         {copyStatus === "error" && <a className={linkClass} href={`mailto:${EMAIL}`}>{EMAIL}</a>}
       </div>
