@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 const EMAIL = "kaustubh.kislay@gmail.com";
-const linkClass = "underline underline-offset-4 hover:decoration-2";
+const linkClass = "text-accent underline underline-offset-4 hover:text-accent-hover hover:decoration-2";
 const profiles = [
   { label: "github", href: "https://github.com/kaustubhkislay" },
   { label: "linkedin", href: "https://www.linkedin.com/in/kaustubh-kislay" },

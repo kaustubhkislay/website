@@ -9,7 +9,7 @@ const bioLinkClass = "text-accent underline decoration-1 underline-offset-2 tran
 
 export default function Home() {
   return (
-    <main aria-label="Home" className="mx-auto w-full max-w-[768px] px-5 pt-8 pb-12 text-center sm:px-8 sm:pt-16">
+    <main aria-label="Home" className="home-page mx-auto w-full max-w-[768px] px-5 pt-8 pb-12 text-center sm:px-8 sm:pt-16">
       <Image
         src="/sunset-banner.jpeg"
         alt="The sun sets behind a wooded ridge."
@@ -23,8 +23,9 @@ export default function Home() {
         the true nature of man is fire
       </blockquote>
 
-      <p className="mx-auto mt-7 max-w-[58ch] text-base leading-7">
-        My name is Kaustubh (cause-tu̇b) Kislay, I think de-risking transformative AI is of utmost importance.
+      <p className="mx-auto mt-7 max-w-[58ch] text-left text-base leading-7">
+        My name is <span className="text-accent">Kaustubh</span> (cause-tu̇b) <span className="text-accent">Kislay</span>,
+        I think de-risking transformative AI is of utmost importance.
         Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
         I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
         <a href="http://aisaidsimply.com" className={bioLinkClass}>aisaidsimply.com</a> and{" "}
@@ -104,7 +105,7 @@ function Affiliation({
           href={href}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-text-faint underline decoration-1 underline-offset-2 transition-colors hover:text-accent-hover"
+          className={bioLinkClass}
         >
           {org}
         </a>

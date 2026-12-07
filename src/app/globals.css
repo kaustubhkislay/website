@@ -30,6 +30,11 @@
   --border-accent: #d4d4d4;
 }
 
+.home-page {
+  --accent: #914522;
+  --accent-hover: #692f16;
+}
+
 html,
 body {
   overflow-x: clip;
