@@ -27,10 +27,8 @@ const titleLinkClass = "text-[17px] font-medium text-text hover:text-accent-hove
 
 export default function WritingPage() {
   return (
-    <main className="mx-auto max-w-[640px] px-6 pt-16 pb-12">
-      <Link href="/" className="text-sm text-accent no-underline">&lt;back</Link>
-
-      <h1 className="mt-8 text-3xl sm:text-4xl font-bold tracking-tight leading-[1.05] text-text">
+    <main className="mx-auto max-w-[640px] px-6 pt-8 pb-12">
+      <h1 className="text-3xl sm:text-4xl font-bold tracking-tight leading-[1.05] text-text">
         Everything I write
       </h1>
 

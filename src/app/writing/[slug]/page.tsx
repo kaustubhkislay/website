@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Fragment } from "react";
 import { articles } from "../articles";
@@ -48,10 +47,9 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
   const article = await getArticle(params);
   const Content = article.default;
   return (
-    <main className="mx-auto max-w-[720px] px-6 pt-12 pb-20 sm:pt-16">
-      <Link href="/writing" className="text-sm text-accent underline underline-offset-2 hover:text-accent-hover">&lt;back</Link>
+    <main className="mx-auto max-w-[720px] px-6 pt-8 pb-20">
       <article>
-        <header className="mt-8 mb-9">
+        <header className="mb-9">
           <h1 className="text-3xl font-bold tracking-tight text-text leading-tight sm:text-4xl">{article.title}</h1>
           {"authors" in article && (
             <p className="mt-4 text-base text-text">

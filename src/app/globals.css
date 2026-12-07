@@ -35,6 +35,10 @@ body {
   overflow-x: clip;
 }
 
+html:has(.writing-navigation) {
+  scrollbar-gutter: stable;
+}
+
 body {
   background-color: var(--bg);
   color: var(--text-muted);
