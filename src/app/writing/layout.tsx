@@ -9,7 +9,7 @@ export default function WritingLayout({ children }: { children: ReactNode }) {
 
   return (
     <>
-      <nav aria-label="Writing navigation" className="writing-navigation mx-auto max-w-[640px] px-6 pt-16">
+      <nav aria-label="Writing navigation" className="writing-navigation mx-auto max-w-[720px] px-6 pt-16">
         <Link
           href={onIndex ? "/" : "/writing"}
           aria-label={onIndex ? "Back to home" : "Back to Writing"}
