@@ -17,25 +17,14 @@ export default function Home() {
           </h1>
           <ContactBar />
 
-          <div className="mt-4 space-y-2 text-[15px] text-text-muted leading-relaxed">
-            <p>I&apos;m trying to make AI go well.</p>
-            <p>
-              I{" "}
-              <Link href="/writing" className={bioLinkClass}>
-                write
-              </Link>
-              .
-            </p>
-            <p>
-              <a href="https://dconai.org/" className={bioLinkClass}>
-                DC on AI
-              </a>
-              {" and "}
-              <a href="https://aisaidsimply.com/" className={bioLinkClass}>
-                AI Said Simply
-              </a>
-            </p>
-          </div>
+          <p className="mt-4 text-[15px] text-text-muted leading-relaxed">
+            My name is Kaustubh (cause-tu̇b) Kislay, I think de-risking transformative AI is of utmost importance.
+            Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
+            I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
+            <a href="http://aisaidsimply.com" className={bioLinkClass}>aisaidsimply.com</a> and{" "}
+            <a href="http://dconai.org" className={bioLinkClass}>dconai.org</a>.
+            Reach out if you are interested in learning more about my background or what I’m working on.
+          </p>
         </div>
 
         <div className="aspect-[4/5] overflow-hidden">
