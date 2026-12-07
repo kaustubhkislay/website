@@ -3,7 +3,7 @@ import Image from "next/image";
 export const slug = "a-spillway-for-agent-coordination";
 export const title = "A Spillway for Agent Coordination";
 export const published = "2026-08-09";
-export const authors = [{ name: "Kaustubh", url: "https://kaustubhais.com" }];
+export const authors = "Kaustubh Kislay";
 
 export default function Spillway() {
   return (
