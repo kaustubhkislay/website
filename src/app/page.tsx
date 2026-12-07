@@ -2,10 +2,12 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ContactBar } from "./contact-bar";
+import { NamePronunciation } from "./name-pronunciation";
 
 // Temporarily hide affiliations; set to true to restore the section.
 const SHOW_AFFILIATIONS = false;
 const bioLinkClass = "text-accent underline decoration-1 underline-offset-2 transition-colors hover:text-accent-hover";
+const linkedInUrl = "https://www.linkedin.com/in/kaustubh-kislay";
 
 export default function Home() {
   return (
@@ -22,9 +24,9 @@ export default function Home() {
 
       <p className="mt-7 text-left text-base leading-7">
         My name is{" "}
-        <a href="https://www.linkedin.com/in/kaustubh-kislay" className={bioLinkClass}>
-          Kaustubh <span className="text-text">(cause-tu̇b)</span> Kislay
-        </a>.
+        <a href={linkedInUrl} className={bioLinkClass}>Kaustubh</a>{" "}
+        <NamePronunciation />{" "}
+        <a href={linkedInUrl} className={bioLinkClass}>Kislay</a>.
         I think de-risking transformative AI is of utmost importance.
         Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
         I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}

@@ -26,7 +26,13 @@ export function getSitemapDates(cwd = process.cwd()) {
   }));
 
   return {
-    home: lastChange("src/app/page.tsx", "src/app/contact-bar.tsx", "public/sunset-banner.jpeg"),
+    home: lastChange(
+      "src/app/page.tsx",
+      "src/app/contact-bar.tsx",
+      "src/app/name-pronunciation.tsx",
+      "public/sunset-banner.jpeg",
+      "public/audio/kaustubh.mp3",
+    ),
     writing: lastChange("src/app/writing"),
     articles,
   };
