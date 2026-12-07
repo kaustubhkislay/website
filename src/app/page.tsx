@@ -9,7 +9,7 @@ const bioLinkClass = "text-accent underline decoration-1 underline-offset-2 tran
 
 export default function Home() {
   return (
-    <main aria-label="Home" className="home-page grid grid-cols-[minmax(0,58ch)] justify-center px-5 pt-8 pb-12 text-center sm:px-8 sm:pt-16">
+    <main aria-label="Home" className="home-page grid min-h-svh grid-cols-[minmax(0,58ch)] place-content-center px-5 py-8 text-center sm:px-8">
       <Image
         src="/sunset-banner.jpeg"
         alt="The sun sets behind a wooded ridge."
