@@ -9,18 +9,18 @@ const bioLinkClass = "text-accent underline decoration-1 underline-offset-2 tran
 
 export default function Home() {
   return (
-    <main aria-label="Home" className="home-page mx-auto w-full max-w-[768px] px-5 pt-8 pb-12 text-center sm:px-8 sm:pt-16">
+    <main aria-label="Home" className="home-page grid grid-cols-[minmax(0,58ch)] justify-center px-5 pt-8 pb-12 text-center sm:px-8 sm:pt-16">
       <Image
         src="/sunset-banner.jpeg"
         alt="The sun sets behind a wooded ridge."
         width={1500}
         height={500}
-        sizes="(min-width: 768px) 704px, 100vw"
+        sizes="(min-width: 640px) min(58ch, calc(100vw - 4rem)), min(58ch, calc(100vw - 2.5rem))"
         preload
-        className="mx-auto h-auto w-full"
+        className="h-auto w-full"
       />
 
-      <p className="mx-auto mt-7 max-w-[58ch] text-left text-base leading-7">
+      <p className="mt-7 text-left text-base leading-7">
         My name is{" "}
         <a href="https://www.linkedin.com/in/kaustubh-kislay" className={bioLinkClass}>
           Kaustubh <span className="text-text">(cause-tu̇b)</span> Kislay
