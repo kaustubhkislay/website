@@ -7,7 +7,7 @@ Tailwind v4, deployed on Vercel at [kaustubhais.com](https://kaustubhais.com).
 
 | Route       | What it is                                                        |
 | ----------- | ----------------------------------------------------------------- |
-| `/`         | Sunset banner, quote, bio, and contact links.                             |
+| `/`         | Sunset banner, bio, and contact links.                             |
 | `/writing`  | Article index.                                                   |
 | `/writing/[slug]` | Full articles with local images and video.                 |
 

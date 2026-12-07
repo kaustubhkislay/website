@@ -5,7 +5,7 @@ import { ContactBar } from "./contact-bar";
 
 // Temporarily hide affiliations; set to true to restore the section.
 const SHOW_AFFILIATIONS = false;
-const bioLinkClass = "text-accent underline decoration-1 underline-offset-2 transition-colors hover:text-accent-hover";
+const bioLinkClass = "text-accent transition-colors hover:text-accent-hover";
 
 export default function Home() {
   return (
@@ -19,12 +19,12 @@ export default function Home() {
         preload
         className="mx-auto h-auto w-full"
       />
-      <blockquote className="mt-5 text-xl leading-snug italic">
-        the true nature of man is fire
-      </blockquote>
 
       <p className="mx-auto mt-7 max-w-[58ch] text-left text-base leading-7">
-        My name is <span className="text-accent">Kaustubh</span> (cause-tu̇b) <span className="text-accent">Kislay</span>.
+        My name is{" "}
+        <a href="https://www.linkedin.com/in/kaustubh-kislay" className={bioLinkClass}>
+          Kaustubh <span className="text-text">(cause-tu̇b)</span> Kislay
+        </a>.
         I think de-risking transformative AI is of utmost importance.
         Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
         I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}

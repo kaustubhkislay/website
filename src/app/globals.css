@@ -24,15 +24,10 @@
   --text-faint: var(--text);
   --text-ghost: var(--text);
   --heading: var(--text);
-  --accent: var(--text);
-  --accent-hover: var(--text);
+  --accent: #286b45;
+  --accent-hover: #194b2e;
   --border: #e6e6e6;
   --border-accent: #d4d4d4;
-}
-
-.home-page {
-  --accent: #914522;
-  --accent-hover: #692f16;
 }
 
 html,
