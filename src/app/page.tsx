@@ -24,7 +24,7 @@ export default function Home() {
       </blockquote>
 
       <p className="mx-auto mt-7 max-w-[58ch] text-left text-base leading-7">
-        My name is <span className="text-accent">Kaustubh</span> (cause-tu̇b) <span className="text-accent">Kislay</span>,
+        My name is <span className="text-accent">Kaustubh</span> (cause-tu̇b) <span className="text-accent">Kislay</span>.
         I think de-risking transformative AI is of utmost importance.
         Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
         I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
