@@ -25,13 +25,13 @@ export default function OneOnOnes() {
 
       <h2><strong>Goal-Setting</strong></h2>
 
-      <p>In order to figure out who you want to meet with, you should first figure out what you want from the conference you are going to. I suggest you go to a conference with specific goals, such as getting a work trial at organization X, or earning mentorship from one of a group of people. Your approach to your one-on-ones will differ greatly depending on these goals. You can derive these goals from your career doc and from suggestions of those around you. If you don’t have people to talk to, consider talking to Claude or getting 80,000 Hours or EA career advising.</p>
+      <p>In order to figure out who you want to meet with, you should first figure out what you want from the conference you are going to. I suggest you go to a conference with specific goals, such as getting a work trial at organization X, or earning mentorship from one of a group of people. Your approach to your one-on-ones will differ greatly depending on these goals. You can derive these goals from your career doc and from suggestions of those around you (or Claude).</p>
 
       <p>A realistic goal might look like: “I want to schedule one-on-ones with 10 industry professionals in subfields I am considering. I want to talk to them about their experience, advice, and how I can break into their field. I want to maintain contact with at least half.”</p>
 
       <h2><strong>Tips for deciding on people to talk to</strong></h2>
 
-      <p>Oftentimes, conferences like EAG or other AI Safety conferences will have a ton of cracked people whom you’d want to talk to but can’t all meet. You should ideally scan all of the profiles and identify a list of people you could talk to, then narrow this down as you approach the conference date. Also, you can try to plug every participant’s profile into Claude, plug in your career doc, and ask Claude about the top 20 or so people you should talk to.</p>
+      <p>Oftentimes, conferences like AIHF or other AI Safety conferences will have a ton of cracked people whom you’d want to talk to but can’t all meet. You should ideally scan all of the profiles and identify a list of people you could talk to, then narrow this down as you approach the conference date. Also, you can try to plug every participant’s profile into Claude, plug in your career doc, and ask Claude about the top 20 or so people you should talk to.</p>
 
       <p>Generally, you should meet with people you can learn from but also provide value to. One-on-ones should be mutually beneficial, and you should present them as such. For example, it might not be worth it to reach out to some top researcher if you have only just entered the field. On the other hand, you should reach out to people to whom you can bring value in the form of research discussion, advice, or otherwise. That shouldn’t discourage you from shooting your shot, of course; just prioritize people you can bring mutual value to.</p>
 
