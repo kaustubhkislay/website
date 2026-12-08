@@ -25,3 +25,18 @@ export const listedArticles = articles.filter(
 export function articleHref(article: (typeof articles)[number]) {
   return "pdfPath" in article ? article.pdfPath : `/writing/${article.slug}`;
 }
+
+export const publications = [
+  {
+    title: "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks",
+    href: "https://arxiv.org/abs/2608.30724",
+  },
+  {
+    title: "Quantifying Phonosemantic Iconicity Distributionally in 6 Languages",
+    href: "https://arxiv.org/abs/2510.14040",
+  },
+  {
+    title: "Evaluating K-Fold Cross Validation for Transformer Based Symbolic Regression Models",
+    href: "https://arxiv.org/abs/2410.21896",
+  },
+];

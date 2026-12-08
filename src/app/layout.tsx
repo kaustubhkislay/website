@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { BASE_URL } from "./sitemap";
+import { BASE_URL } from "./site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -41,6 +41,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link rel="describedby" href="/llms.txt" type="text/plain" />
         <link rel="preconnect" href="https://use.typekit.net" crossOrigin="anonymous" />
         <link rel="preconnect" href="https://p.typekit.net" crossOrigin="anonymous" />
         <link rel="preload" as="style" href="https://use.typekit.net/hem0twr.css" />

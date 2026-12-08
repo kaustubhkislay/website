@@ -37,13 +37,14 @@ test("each page keeps the date of its own content in full and shallow clones", (
   assert.deepEqual(getSitemapDates(repo), { home: "2026-01-03", writing: "2026-01-02", articles: {} });
   commit("public/sunset-banner.jpeg", "2026-01-04T12:00:00Z");
   assert.deepEqual(getSitemapDates(repo), { home: "2026-01-04", writing: "2026-01-02", articles: {} });
+  commit("src/app/site.ts", "2026-01-05T09:00:00Z");
   commit("src/app/writing/page.tsx", "2026-01-05T12:00:00Z");
   commit("README.md", "2026-01-06T12:00:00Z");
   commit("src/app/writing/_articles/first.tsx", "2026-01-07T12:00:00Z");
   commit("src/app/writing/_articles/second.tsx", "2026-01-08T12:00:00Z");
   commit("public/writing/first/figure.png", "2026-01-09T12:00:00Z");
   const expected = {
-    home: "2026-01-04", writing: "2026-01-08",
+    home: "2026-01-05", writing: "2026-01-08",
     articles: { first: "2026-01-09", second: "2026-01-08" },
   };
   assert.deepEqual(getSitemapDates(repo), expected);

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { articleHref, listedArticles } from "./articles";
+import { articleHref, listedArticles, publications } from "./articles";
 
 export const metadata = {
   title: "Writing",
@@ -7,21 +7,6 @@ export const metadata = {
     "Essays and research writing on AI safety, alignment, and adjacent topics.",
   alternates: { canonical: "/writing" },
 };
-
-const publications = [
-  {
-    title: "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks",
-    href: "https://arxiv.org/abs/2608.30724",
-  },
-  {
-    title: "Quantifying Phonosemantic Iconicity Distributionally in 6 Languages",
-    href: "https://arxiv.org/abs/2510.14040",
-  },
-  {
-    title: "Evaluating K-Fold Cross Validation for Transformer Based Symbolic Regression Models",
-    href: "https://arxiv.org/abs/2410.21896",
-  },
-];
 
 const titleLinkClass = "text-[17px] font-medium text-text hover:text-accent-hover transition-colors";
 

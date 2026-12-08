@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ContactBar } from "./contact-bar";
+import { projectUrls } from "./site";
 
 // Temporarily hide affiliations; set to true to restore the section.
 const SHOW_AFFILIATIONS = false;
@@ -28,8 +29,8 @@ export default function Home() {
         I think de-risking transformative AI is of the utmost importance.
         Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
         I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
-        <a href="http://aisaidsimply.com" className={bioLinkClass}>aisaidsimply.com</a> and{" "}
-        <a href="http://dconai.org" className={bioLinkClass}>dconai.org</a>.
+        <a href={projectUrls["aisaidsimply.com"]} className={bioLinkClass}>aisaidsimply.com</a> and{" "}
+        <a href={projectUrls["dconai.org"]} className={bioLinkClass}>dconai.org</a>.
         Reach out if you are interested in learning more about my background or what I’m working on.
       </p>
       <ContactBar />
