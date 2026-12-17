@@ -29,7 +29,7 @@ export default function Home() {
         I think de-risking transformative AI is of the utmost importance.
         Nowadays, my time is largely spent working on AI policy research, writing, and advocacy.
         I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
-        <a href={projectUrls["aisaidsimply.co"]} className={bioLinkClass}>aisaidsimply.co</a>,{" "}
+        <a href={projectUrls["aisaidsimply.com"]} className={bioLinkClass}>aisaidsimply.com</a>,{" "}
         <a href={projectUrls["dconai.org"]} className={bioLinkClass}>dconai.org</a>, and{" "}
         <a href={projectUrls.daymark} className={bioLinkClass}>daymark</a>.
         Reach out if you are interested in learning more about my background or what I’m working on.
