@@ -27,8 +27,9 @@ export default function Home() {
         <a href={linkedInUrl} className={bioLinkClass}>Kaustubh</a> (cause-tu̇b){" "}
         <a href={linkedInUrl} className={bioLinkClass}>Kislay</a>.
         In pursuit of a flourishing world, I believe de-risking transformative AI is of the utmost importance.
-        My time is largely spent working on AI policy research, writing, and advocacy.
-        I enjoy <Link href="/writing" className={bioLinkClass}>writing</Link> and making cool projects like{" "}
+        My time is largely spent working on AI policy research,{" "}
+        <Link href="/writing" className={bioLinkClass}>writing</Link>, and advocacy.
+        I enjoy making cool projects like{" "}
         <a href={projectUrls["aisaidsimply.com"]} className={bioLinkClass}>aisaidsimply.com</a>,{" "}
         <a href={projectUrls["dconai.org"]} className={bioLinkClass}>dconai.org</a>, and{" "}
         <a href={projectUrls.daymark} className={bioLinkClass}>daymark</a>.
